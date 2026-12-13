@@ -21,6 +21,7 @@
   <img src="/Images/GitHubFoundations.png" width="70" height="70">
   <img src="/Images/AzureFundamentals.png" width="70" height="70">
   <img src="/Images/AzureDataFundamentals.png" width="70" height="70">
+  <img src="/Images/FabricDataEngineerAssociate.png" width="70" height="70">
   <img src="/Images/AWSCloudPractitioner.png" width="70" height="70">
   <img src="/Images/DatabricksFundamentals.png" width="70" height="70">
   <img src="/Images/DatabricksDataGovernanceFundamentals.png" width="70" height="70">
